@@ -4,28 +4,28 @@ cask "docket" do
   arch arm: "arm64", intel: "amd64"
   binary "docket-#{os}-#{arch}", target: "dkt"
 
-  version "0.30.0"
+  version "0.30.1"
 
   on_macos do
     on_arm do
-      sha256 "a46ecf7567178cbd2be0be801e4485af7fd957c8ef72a856f6608bf4217cd619"
+      sha256 "331ac9eefc0e3458cef6cf6629030b3081461fb95fb0e9cc91ed8305324040bc"
       url "https://github.com/joshgummersall/docket/releases/download/v#{version}/docket-darwin-arm64"
       binary "docket-darwin-arm64", target: "docket"
     end
     on_intel do
-      sha256 "e2c0dda281164bebf71d3016502e56baffa0abb1d8810701a20b33e5381ca41a"
+      sha256 "8ea344d8bd53cd3d58c03766b8e0778a9141c36a8745bcb927ae5a917caef0aa"
       url "https://github.com/joshgummersall/docket/releases/download/v#{version}/docket-darwin-amd64"
       binary "docket-darwin-amd64", target: "docket"
     end
   end
   on_linux do
     on_arm do
-      sha256 "dba32315e407a2a10da4ad98b55a432cfb24066baac7acc1b57b32182c464643"
+      sha256 "b5cda82dd7a8fb6ca3c5cae91ecf278cee502fcf68dd4a95cf9575ba3732f9a2"
       url "https://github.com/joshgummersall/docket/releases/download/v#{version}/docket-linux-arm64"
       binary "docket-linux-arm64", target: "docket"
     end
     on_intel do
-      sha256 "5280629e3abe4d954bce82968f4ce12a724ff5a07452819fc074ac1e57a5e554"
+      sha256 "95b619494a5997f6fc3510d25979cf8f673b2f1bbce172bf3ec8a3024511fa3c"
       url "https://github.com/joshgummersall/docket/releases/download/v#{version}/docket-linux-amd64"
       binary "docket-linux-amd64", target: "docket"
     end
